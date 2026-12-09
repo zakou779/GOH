@@ -2,10 +2,10 @@ plugins {
     id 'com.android.application'
 }
 android {
-    namespace 'com.zakou.liatv'
+    namespace 'com.zakaria.studio'
     compileSdk 35
     defaultConfig {
-        applicationId 'com.zakou.liatv'
+        applicationId 'com.zakaria.studio'
         minSdk 23
         targetSdk 35
         versionCode 1
